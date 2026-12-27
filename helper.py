@@ -5,4 +5,8 @@ print(b)
 'ddjfj'
 'nffj'
 
+<<<<<<< HEAD
 d='ok lets do'
+=======
+c='finally all done'
+>>>>>>> final
