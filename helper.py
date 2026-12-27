@@ -4,3 +4,5 @@ print(a)
 print(b)
 'ddjfj'
 'nffj'
+
+d='ok lets do'
